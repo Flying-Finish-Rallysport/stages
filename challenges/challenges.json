@@ -1,162 +1,6 @@
 {
- "generated": "2026-11-07T11:50:19.723Z",
+ "generated": "2026-11-28T09:02:48.101Z",
  "challenges": [
-  {
-   "id": "2026-W44-stage",
-   "kind": "stage",
-   "title": "Week 44 stage",
-   "starts": "2026-10-26T00:00:00.000Z",
-   "ends": "2026-11-02T00:00:00.000Z",
-   "car": "impreza03",
-   "car_name": "Subaru Impreza GDA WRC2003 (S9) 2006",
-   "stages": [
-    {
-     "map": 108,
-     "name": "Osli - Stryckovy",
-     "weather": "bad",
-     "tyre": null
-    }
-   ]
-  },
-  {
-   "id": "2026-W44-rally",
-   "kind": "rally",
-   "title": "Week 44 rally",
-   "starts": "2026-10-26T00:00:00.000Z",
-   "ends": "2026-11-02T00:00:00.000Z",
-   "car": "Polo_gti_r5",
-   "car_name": "VW Polo GTI R5",
-   "stages": [
-    {
-     "map": 22,
-     "name": "Chirdonhead",
-     "weather": "good",
-     "tyre": null
-    },
-    {
-     "map": 995,
-     "name": "Kormoran II",
-     "weather": "good",
-     "tyre": null
-    },
-    {
-     "map": 54,
-     "name": "Tanner",
-     "weather": "good",
-     "tyre": null
-    },
-    {
-     "map": 587,
-     "name": "Swiss IV",
-     "weather": "good",
-     "tyre": null
-    }
-   ]
-  },
-  {
-   "id": "2026-W45-stage",
-   "kind": "stage",
-   "title": "Week 45 stage",
-   "starts": "2026-11-02T00:00:00.000Z",
-   "ends": "2026-11-09T00:00:00.000Z",
-   "car": "FORD_FOCUS_2006",
-   "car_name": "Ford Focus Mk II RS WRC 2006",
-   "stages": [
-    {
-     "map": 65,
-     "name": "Prospect Ridge II",
-     "weather": "bad",
-     "tyre": null
-    }
-   ]
-  },
-  {
-   "id": "2026-W45-rally",
-   "kind": "rally",
-   "title": "Week 45 rally",
-   "starts": "2026-11-02T00:00:00.000Z",
-   "ends": "2026-11-09T00:00:00.000Z",
-   "car": "AUDI_QUATTRO_A1_GrpB",
-   "car_name": "Audi quattro A1 GrpB",
-   "stages": [
-    {
-     "map": 61,
-     "name": "Fraizer Wells",
-     "weather": "bad",
-     "tyre": null
-    },
-    {
-     "map": 561,
-     "name": "Loch Ard (2/2)",
-     "weather": "bad",
-     "tyre": null
-    },
-    {
-     "map": 830,
-     "name": "Azov",
-     "weather": "bad",
-     "tyre": null
-    },
-    {
-     "map": 107,
-     "name": "PTD RallySprint",
-     "weather": "bad",
-     "tyre": null
-    }
-   ]
-  },
-  {
-   "id": "2026-W46-stage",
-   "kind": "stage",
-   "title": "Week 46 stage",
-   "starts": "2026-11-09T00:00:00.000Z",
-   "ends": "2026-11-16T00:00:00.000Z",
-   "car": "IMPREZA_WRX_STI_11",
-   "car_name": "Subaru Impreza WRX STI",
-   "stages": [
-    {
-     "map": 100,
-     "name": "Vinec-Skalsko",
-     "weather": "bad",
-     "tyre": null
-    }
-   ]
-  },
-  {
-   "id": "2026-W46-rally",
-   "kind": "rally",
-   "title": "Week 46 rally",
-   "starts": "2026-11-09T00:00:00.000Z",
-   "ends": "2026-11-16T00:00:00.000Z",
-   "car": "i20_WRC_20",
-   "car_name": "Hyundai i20 Coupe WRC 2020",
-   "stages": [
-    {
-     "map": 700,
-     "name": "Passo Valle",
-     "weather": "good",
-     "tyre": null
-    },
-    {
-     "map": 1105,
-     "name": "Komarov RS",
-     "weather": "good",
-     "tyre": null
-    },
-    {
-     "map": 595,
-     "name": "Sardian",
-     "weather": "good",
-     "tyre": null
-    },
-    {
-     "map": 149,
-     "name": "Sieversdorf V1.1",
-     "weather": "good",
-     "tyre": null
-    }
-   ]
-  },
   {
    "id": "2026-W47-stage",
    "kind": "stage",
@@ -288,12 +132,6 @@
    "car_name": "Peugeot 208 R2",
    "stages": [
     {
-     "map": 115,
-     "name": "Polygon TATRA Koprivnice",
-     "weather": "bad",
-     "tyre": null
-    },
-    {
      "map": 721,
      "name": "Verkiai 2010 Reversed",
      "weather": "bad",
@@ -308,6 +146,12 @@
     {
      "map": 1104,
      "name": "Slusovice RS",
+     "weather": "bad",
+     "tyre": null
+    },
+    {
+     "map": 46,
+     "name": "Cote d'Arbroz II",
      "weather": "bad",
      "tyre": null
     }
@@ -673,6 +517,162 @@
      "map": 1000,
      "name": "Biskupice 2004",
      "weather": "bad",
+     "tyre": null
+    }
+   ]
+  },
+  {
+   "id": "2027-W04-stage",
+   "kind": "stage",
+   "title": "Week 04 stage",
+   "starts": "2027-01-25T00:00:00.000Z",
+   "ends": "2027-02-01T00:00:00.000Z",
+   "car": "delta_4wd",
+   "car_name": "Lancia Delta HF 4WD GrpA",
+   "stages": [
+    {
+     "map": 533,
+     "name": "Karowa 2009",
+     "weather": "bad",
+     "tyre": null
+    }
+   ]
+  },
+  {
+   "id": "2027-W04-rally",
+   "kind": "rally",
+   "title": "Week 04 rally",
+   "starts": "2027-01-25T00:00:00.000Z",
+   "ends": "2027-02-01T00:00:00.000Z",
+   "car": "Impreza_N14_Pro",
+   "car_name": "Subaru Impreza N14 N4",
+   "stages": [
+    {
+     "map": 755,
+     "name": "Dolmen",
+     "weather": "bad",
+     "tyre": null
+    },
+    {
+     "map": 585,
+     "name": "SWISS II",
+     "weather": "bad",
+     "tyre": null
+    },
+    {
+     "map": 145,
+     "name": "Versme",
+     "weather": "bad",
+     "tyre": null
+    },
+    {
+     "map": 51,
+     "name": "Noiker",
+     "weather": "bad",
+     "tyre": null
+    }
+   ]
+  },
+  {
+   "id": "2027-W05-stage",
+   "kind": "stage",
+   "title": "Week 05 stage",
+   "starts": "2027-02-01T00:00:00.000Z",
+   "ends": "2027-02-08T00:00:00.000Z",
+   "car": "C3_r5",
+   "car_name": "Citroen C3 R5",
+   "stages": [
+    {
+     "map": 139,
+     "name": "RSI slalom Shonen",
+     "weather": "good",
+     "tyre": null
+    }
+   ]
+  },
+  {
+   "id": "2027-W05-rally",
+   "kind": "rally",
+   "title": "Week 05 rally",
+   "starts": "2027-02-01T00:00:00.000Z",
+   "ends": "2027-02-08T00:00:00.000Z",
+   "car": "impreza95",
+   "car_name": "Subaru Impreza GC8 555 GrpA",
+   "stages": [
+    {
+     "map": 545,
+     "name": "Junior Wheels I",
+     "weather": "bad",
+     "tyre": null
+    },
+    {
+     "map": 1521,
+     "name": "Sherwood Forest (1/2)",
+     "weather": "bad",
+     "tyre": null
+    },
+    {
+     "map": 145,
+     "name": "Versme",
+     "weather": "bad",
+     "tyre": null
+    },
+    {
+     "map": 65,
+     "name": "Prospect Ridge II",
+     "weather": "bad",
+     "tyre": null
+    }
+   ]
+  },
+  {
+   "id": "2027-W06-stage",
+   "kind": "stage",
+   "title": "Week 06 stage",
+   "starts": "2027-02-08T00:00:00.000Z",
+   "ends": "2027-02-15T00:00:00.000Z",
+   "car": "i20_N_rally2",
+   "car_name": "Hyundai i20 N Rally2",
+   "stages": [
+    {
+     "map": 94,
+     "name": "Stryckovy okruh",
+     "weather": "bad",
+     "tyre": null
+    }
+   ]
+  },
+  {
+   "id": "2027-W06-rally",
+   "kind": "rally",
+   "title": "Week 06 rally",
+   "starts": "2027-02-08T00:00:00.000Z",
+   "ends": "2027-02-15T00:00:00.000Z",
+   "car": "i20_WRC_20",
+   "car_name": "Hyundai i20 Coupe WRC 2020",
+   "stages": [
+    {
+     "map": 155,
+     "name": "Humalamaki",
+     "weather": "good",
+     "tyre": null
+    },
+    {
+     "map": 24,
+     "name": "Harwood forest II",
+     "weather": "good",
+     "tyre": null
+    },
+    {
+     "map": 831,
+     "name": "Azov II",
+     "weather": "good",
+     "tyre": null
+    },
+    {
+     "map": 21,
+     "name": "Falstone",
+     "weather": "good",
      "tyre": null
     }
    ]
