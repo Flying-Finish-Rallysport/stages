@@ -1,58 +1,6 @@
 {
- "generated": "2026-11-28T09:02:48.101Z",
+ "generated": "2026-11-30T00:08:18.146Z",
  "challenges": [
-  {
-   "id": "2026-W47-stage",
-   "kind": "stage",
-   "title": "Week 47 stage",
-   "starts": "2026-11-16T00:00:00.000Z",
-   "ends": "2026-11-23T00:00:00.000Z",
-   "car": "evo_IXR4",
-   "car_name": "Mitsubishi Lancer Evo IX R4",
-   "stages": [
-    {
-     "map": 411,
-     "name": "Zaton (1/2)",
-     "weather": "good",
-     "tyre": null
-    }
-   ]
-  },
-  {
-   "id": "2026-W47-rally",
-   "kind": "rally",
-   "title": "Week 47 rally",
-   "starts": "2026-11-16T00:00:00.000Z",
-   "ends": "2026-11-23T00:00:00.000Z",
-   "car": "AUDI_QUATTRO_A1_GrpB",
-   "car_name": "Audi quattro A1 GrpB",
-   "stages": [
-    {
-     "map": 607,
-     "name": "Sturec (1/2)",
-     "weather": "good",
-     "tyre": null
-    },
-    {
-     "map": 449,
-     "name": "SSS Valasske Mezirici",
-     "weather": "good",
-     "tyre": null
-    },
-    {
-     "map": 556,
-     "name": "Maton II",
-     "weather": "good",
-     "tyre": null
-    },
-    {
-     "map": 911,
-     "name": "Torre Vecchia",
-     "weather": "good",
-     "tyre": null
-    }
-   ]
-  },
   {
    "id": "2026-W48-stage",
    "kind": "stage",
@@ -673,6 +621,58 @@
      "map": 21,
      "name": "Falstone",
      "weather": "good",
+     "tyre": null
+    }
+   ]
+  },
+  {
+   "id": "2027-W07-stage",
+   "kind": "stage",
+   "title": "Week 07 stage",
+   "starts": "2027-02-15T00:00:00.000Z",
+   "ends": "2027-02-22T00:00:00.000Z",
+   "car": "C3_r5",
+   "car_name": "Citroen C3 R5",
+   "stages": [
+    {
+     "map": 591,
+     "name": "Blanare (2/2)",
+     "weather": "good",
+     "tyre": null
+    }
+   ]
+  },
+  {
+   "id": "2027-W07-rally",
+   "kind": "rally",
+   "title": "Week 07 rally",
+   "starts": "2027-02-15T00:00:00.000Z",
+   "ends": "2027-02-22T00:00:00.000Z",
+   "car": "PORSCHE911GT3RS",
+   "car_name": "Peugeot 208 T16 R5",
+   "stages": [
+    {
+     "map": 111,
+     "name": "RZ Komarov (1/2)",
+     "weather": "bad",
+     "tyre": null
+    },
+    {
+     "map": 1012,
+     "name": "Puy Du Lac",
+     "weather": "bad",
+     "tyre": null
+    },
+    {
+     "map": 518,
+     "name": "Liptakov (1/2)",
+     "weather": "bad",
+     "tyre": null
+    },
+    {
+     "map": 44,
+     "name": "Joux Plane",
+     "weather": "bad",
      "tyre": null
     }
    ]
